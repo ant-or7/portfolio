@@ -1,0 +1,10 @@
+# System & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Workspace & Agent Files
+.claude/
+Skills/
